@@ -22,3 +22,12 @@
 * Response:
     > Successful Login: login successfully <br>
     > Login failure: password or email is wrong <br>
+### Forget password
+* Endpoint: /api/auth/forgetpassword
+* Method: POST
+* Description: Allow the user to receive an email to return his password
+* Request Body: 
+    > email(string): the email is required to send an email <br>
+* Response:
+    > Successful operation: message: please check your email <br>
+    > forget password failure: email does not exist or something went wrong <br>
