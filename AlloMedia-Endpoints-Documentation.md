@@ -5,4 +5,4 @@
 * Method: POST
 * Description: Allow user to register a new account
 * Request Body: 
-> name(string): user full name
+    > name(string): user full name
