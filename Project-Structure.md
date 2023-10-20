@@ -1,33 +1,33 @@
-`node_module
-public
-src
- |--controller
-      |--authController.js
-      |--forgetPasswordController.js
-      |--ResetPasswordController.js
- |--database
-      |--connection.js
- |--helpers
-      |--hashPassword.js
- |--middlewares
-      |--authMiddelware.js
- |--models
-      |--User.js
- |--routes
-      |--auth.js
-      |--forgetPassword.js
-      |--ResetPassword.js
- |--utils
-      |--SendEmail.js 
-test
- |--forgetPassword.test.js
- |--login.test.js
- |--register.test.js
- |--resetPassword.test.js
-.env
-.env-example
-.gitignore
-app.js
-package-lock.json
-package.json
+`node_module <br>
+public <br>
+src <br>
+ |--controller <br>
+      |--authController.js <br>
+      |--forgetPasswordController.js <br>
+      |--ResetPasswordController.js <br>
+ |--database <br>
+      |--connection.js <br>
+ |--helpers <br>
+      |--hashPassword.js <br>
+ |--middlewares <br>
+      |--authMiddelware.js <br>
+ |--models <br>
+      |--User.js <br>
+ |--routes <br>
+      |--auth.js <br>
+      |--forgetPassword.js <br>
+      |--ResetPassword.js <br>
+ |--utils <br>
+      |--SendEmail.js  <br>
+test <br>
+ |--forgetPassword.test.js <br>
+ |--login.test.js <br>
+ |--register.test.js <br>
+ |--resetPassword.test.js <br>
+.env <br>
+.env-example <br>
+.gitignore <br>
+app.js <br>
+package-lock.json <br>
+package.json <br>
 README.md`
