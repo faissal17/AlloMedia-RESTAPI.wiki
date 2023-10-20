@@ -1,0 +1,33 @@
+`node_module
+public
+src
+ |--controller
+      |--authController.js
+      |--forgetPasswordController.js
+      |--ResetPasswordController.js
+ |--database
+      |--connection.js
+ |--helpers
+      |--hashPassword.js
+ |--middlewares
+      |--authMiddelware.js
+ |--models
+      |--User.js
+ |--routes
+      |--auth.js
+      |--forgetPassword.js
+      |--ResetPassword.js
+ |--utils
+      |--SendEmail.js 
+test
+ |--forgetPassword.test.js
+ |--login.test.js
+ |--register.test.js
+ |--resetPassword.test.js
+.env
+.env-example
+.gitignore
+app.js
+package-lock.json
+package.json
+README.md`
