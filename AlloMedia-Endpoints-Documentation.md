@@ -5,10 +5,10 @@
 * Method: POST
 * Description: Allow user to register a new account
 * Request Body: 
-    > name(string): user full name
-    > email(string): user email for registration
-    > password(string): user password
-    > role(string): The user can choose between his role first and register as client or livreur
+    > name(string): user full name <br>
+    > email(string): user email for registration <br>
+    > password(string): user password <br>
+    > role(string): The user can choose between his role first and register as client or livreur <br>
 * Response:
     > Successful registration: User created successfully
     > Registration failure: Validation errors or an existing user with the same email.
