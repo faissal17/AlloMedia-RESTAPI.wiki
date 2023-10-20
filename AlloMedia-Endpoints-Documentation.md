@@ -31,3 +31,13 @@
 * Response:
     > Successful operation: message: please check your email <br>
     > forget password failure: email does not exist or something went wrong <br>
+### Reset Password
+* Endpoint: /api/auth/resetpassword/:token
+* Method: POST
+* Description: Allow the user and after clicking the link sent to his email to reset his password and update it
+* Request Body: 
+    > password(string): new user password <br>
+* Response:
+    > Successful operation: Password reset successfully <br>
+    > reset password failure: token expired or internal server error <br>
+ 
