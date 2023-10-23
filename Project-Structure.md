@@ -1,3 +1,6 @@
+# Structure
+
+
 - node_modules
 - public
 - src
