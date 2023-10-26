@@ -15,3 +15,5 @@
   - NodeMailer is a Node JS module that allows you to send emails from our server easily. [Nodemailer](https://nodemailer.com/)
 8. concurrently: ^8.2.1
   - concurrently use to enables it to handle large numbers of I/O operations simultaneously, without blocking the execution thread [concurrently](https://www.npmjs.com/package/concurrently)
+9. jest: ^29.7.0
+  - Jest is an open-source Javascript testing framework developed by Facebook. [jest](https://jestjs.io/fr/)
