@@ -14,9 +14,17 @@
     - hashPassword.js
   - middlewares
     - authMiddleware.js
+    - clientMiddleware.js
   - models
     - User.js
+    - Role.js
   - routes
+    - client
+       - clientRoute.js
+    - livreur
+       - livreurRoute.js
+    - manager
+       - managerRoute.js
     - auth.js
     - forgetPassword.js
     - ResetPassword.js
