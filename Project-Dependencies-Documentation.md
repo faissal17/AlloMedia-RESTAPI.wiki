@@ -9,4 +9,9 @@
   - Express is a node js web application framework that provides broad features for building web and mobile applications. It is used to build a single page, multipage, and hybrid web application. [ExpressJs](https://expressjs.com/)
 5. jsonwebtoken: ^9.0.2
   - JSON Web Token, is an open standard used to share security information between two parties — a client and a server. [jwt](https://jwt.io/)
-
+6. mongoose: ^7.6.2
+  - Mongoose is a cross-platform embedded web server and networking library its use manages relationships between data. [mongoose](https://mongoosejs.com/docs/)
+7. nodemailer: ^6.9.6 
+  - NodeMailer is a Node JS module that allows you to send emails from our server easily. [Nodemailer](https://nodemailer.com/)
+8. concurrently: ^8.2.1
+  - concurrently use to enables it to handle large numbers of I/O operations simultaneously, without blocking the execution thread [concurrently](https://www.npmjs.com/package/concurrently)
