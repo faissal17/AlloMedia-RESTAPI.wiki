@@ -1,6 +1,5 @@
 # Dependencies
 1. bcryptjs: ^2.4.3 
-* Description:
   - Bcrypt is a password hashing library used for securely storing user passwords. It hashes and verifies passwords, adding a layer of security to user authentication [bcrypt.js](https://www.npmjs.com/package/bcryptjs)
 2. body-parser: "^1.20.2
   - an npm module used to process data sent in an HTTP request body [body-parser](https://www.npmjs.com/package/body-parser)
