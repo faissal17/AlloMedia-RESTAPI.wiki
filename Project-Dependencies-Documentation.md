@@ -16,4 +16,8 @@
 8. concurrently: ^8.2.1
   - concurrently use to enables it to handle large numbers of I/O operations simultaneously, without blocking the execution thread [concurrently](https://www.npmjs.com/package/concurrently)
 9. jest: ^29.7.0
-  - Jest is an open-source Javascript testing framework developed by Facebook. [jest](https://jestjs.io/fr/)
+  - Jest is a delightful JavaScript Testing Framework with a focus on simplicity.. [jest](https://jestjs.io/fr/)
+10. nodemon: ^3.0.1
+  - nodemon is a tool that helps develop Node.js based applications by automatically restarting the node application when file changes in the directory are detected. [nodemon](https://www.npmjs.com/package/nodemon)
+11. cors: ^2.8.5
+  - Cross-Origin Resource Sharing (CORS) is an HTTP-header based mechanism that allows a server to indicate any origins (domain, scheme, or port) [cors](https://developer.mozilla.org/en-US/docs/Web/HTTP/CORS)
